@@ -1,0 +1,5 @@
+# PROTECT THE BACKUP DIRECTORY
+Options -Indexes
+<Files *>
+  deny from all
+</Files>

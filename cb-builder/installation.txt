@@ -1,0 +1,67 @@
+Copyright 2016 Cam Site Builder Software
+License See license agreement in license.txt
+Version 2.30
+Link http://www.roboscripts.net/
+File available since Release 1.00
+
+== Installation Instructions  ==
+
+Don't hesitate to contact our support team if you have any questions or need any help.
+
+Step 1: Upload to your server
+------------------------------
+
+- Unzip the csb.zip file
+- Upload all files and folder to the root of your domain name ie: yoursite.com/
+- If you already have folders with the same name inside the root folder of your domain, don't overwrite those, contact us if you don't know what to do.
+- If you don't already have an .htaccess file inside the root of your domain rename the htaccess.bak file to .htaccess
+- In you already have an .htaccess file inside the root of your domain copy the lines from the htaccess.bak file on top of your .htaccess file
+- Create an img folder or whatever name you wish if there is already one present
+
+yoursite.com/assets
+yoursite.com/cam
+yoursite.com/cb-builder
+yoursite.com/img
+yoursite.com/.htaccess
+yoursite.com/index.php
+
+Step 2: Create a database
+--------------------------
+
+Go to your server's admin panel and create a database, note the credentials somewhere.
+
+Step 3: Enter your database credentials
+----------------------------------------
+
+Navigate to /cb-builder/conf/db.config.php using your FTP client or any File Manager, open the file db.config.php, 
+enter you database credentials and save.
+
+Step 4: Run the installer
+--------------------------
+
+Load the install file in your favorite browser by going to http://www.yoursite.com/cb-builder/install/installer.php and follow the instructions.
+
+PHP Snippets
+---------------------------------
+
+- You can add <?php echo $category_snippet; ?> anywhere in the index.php file to display the current category
+- You can add <?php echo $shortcode['model_name']; ?> anywhere in the /cam/index.php file to display the model name
+
+Create Logo
+---------------------------------
+
+- Go to http://cooltext.com/Logo-Design-Starburst
+- Enter your site name in caps and set Text Size to 35
+- Click on Logo and enter #3876AC in Burst Color, click Create Logo
+- Download the Logo and check its size
+- Open /assets/css/style.css and in YOUR CUSTOM LOGO CSS and find max-width: 308px; 
+- Change the 308 number to the width of you logo
+- If you don't like the logo just choose another one from http://cooltext.com/
+
+Tips & Tricks
+---------------------------------
+
+- Wait until you have more models in the DB than the number you chose in Settings before creating the Online Models Table. 
+
+
+

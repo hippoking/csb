@@ -1,0 +1,81 @@
+Copyright 2016 Cam Site Builder Software
+License See license agreement in license.txt
+Version 2.30
+Link http://www.roboscripts.net/
+File available since Release 1.00
+
+== Update Instructions  ==
+
+*** You only need to follow these instructions if you own a previous version and want to update to the latest one.
+
+Don't hesitate to contact our support team if you have any questions or need any help.
+
+Step 1: Back-up your database
+------------------------------
+
+- You can perform a database back-up directly from your CSB admin panel in User > DB Back up. 
+  When you are done, download the backup to your local computer.
+- Or by using phpMyAdmin if it's installed on your server and you know how to use it.
+ 
+*** You should back-up your DB using both tools if you can.
+
+Step 2: Back-up all your CSB files
+----------------------------------
+
+- Download all your CSB folders and files to your local computer except for the img folder (or whatever you chose to call it).
+
+/assets
+/cam
+/cb-builder
+.htaccess
+index.php or index.shtml
+
+*** Updating to the latest version will overwrite your index files, meaning that you will have to modify it again if you have done some custom work on your theme... 
+I am sorry for the trouble caused and you shouldn't have to redo these step in the future releases.
+
+Step 3: Rename all folders and files
+------------------------------------
+
+- Rename the /assets folder to /assets.bak
+- Rename the /cam folder to /cam.bak
+- Rename the /cb-builder folder to /cb-builder.bak
+- Rename the .htaccess file to htaccess.bak
+- Rename the index.shtml or index.php file to index.shtml.bak or index.php.bak
+
+Step 4: Upload to your server
+------------------------------
+
+- Unzip the last version of the csb-chaturbate.zip (whatever it's called now) file you downloaded from our site
+- Upload the cb-builder folder to the root of your domain name ie: yoursite.com/cb-builder
+
+yoursite.com/assets
+yoursite.com/cam
+yoursite.com/cb-builder
+yoursite.com/.htaccess
+yoursite.com/index.php
+
+Step 5: Overwrite the db.config.php file
+----------------------------------------
+
+- Using your FTP client or file manager navigate to /cb-builder/conf/
+- Overwrite the new db.config.php file with the one you saved on your computer
+
+Step 5: Run the updater
+--------------------------
+
+Load the updater file in your favorite browser by going to http://www.yoursite.com/cb-builder/install/updater.php and follow the instructions
+
+Step 6: Do new settings
+--------------------------
+
+Go to your CSB admin panel and enter the new required settings in the different menu sections.
+
+Step 7: Clean the files
+--------------------------
+
+Once you have tested your admin panel and your site and made sure everything is working fine, you can delete all the .bak folders and files.
+
+That's it, you're done!
+
+Don't hesitate to contact our support team if you have any questions or need any help.
+

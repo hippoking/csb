@@ -1,0 +1,35 @@
+# Redirect to custom folder
+<IfModule mod_rewrite.c>
+Options +FollowSymLinks  
+RewriteEngine On  
+RewriteBase /
+RewriteCond %{SCRIPT_FILENAME} !-d  
+RewriteCond %{SCRIPT_FILENAME} !-f   
+RewriteRule ^cam/(.*)$ ./cam/index.php?url=$1
+RewriteRule ^page/(.*)$ index.php
+RewriteRule ^category/(.*)$ index.php
+</IfModule>
+
+# Redirect to tag page
+<IfModule mod_rewrite.c>
+RewriteCond %{SCRIPT_FILENAME} !-d  
+RewriteCond %{SCRIPT_FILENAME} !-f   
+RewriteRule ^tag/(.*)$ ./tag/index.php?url=$1
+</IfModule>
+
+# Redirect to sitemap
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^sitemap_index\.xml$ ./sitemap/cb.sitemap_index.php?id=1 [L]
+RewriteRule ^sitemap\.xml(.*)$ ./sitemap/cb.sitemap_page.php?%{QUERY_STRING} [L]
+</IfModule>
+
+# Cache files
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/css "access plus 1 week"
+ExpiresByType text/plain "access plus 1 month"
+ExpiresByType application/x-javascript "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 week"
+ExpiresByType application/x-icon "access plus 1 year"
+</IfModule>

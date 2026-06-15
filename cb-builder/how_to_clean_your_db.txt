@@ -1,0 +1,33 @@
+Copyright 2016 Cam Site Builder Software
+License See license agreement in license.txt
+Version 2.30
+Link http://www.roboscripts.net/
+File available since Release 1.00
+
+== DB Cleaning Instructions  ==
+
+*** You only need to follow these instructions if have decided to use the DB cleaning feature which we greatly recommend you to use.
+
+Don't hesitate to contact our support team if you have any questions or need any help.
+
+Step 1: Log in to your Admin panel and go to Settings
+-----------------------------------------------------
+
+- Set 'Update API Data' to YES
+
+- Set 'Clean Database' to YES
+
+- Choose your 'Delete Delay', If you are updating from an earlier version of you are eager to clean up that database you can always
+  choose a lower value for now and raise it in the future. Note that models to be deleted on each cron are limited to 2000. 
+  So again if you want to go faster for whatever reason just set the cron to run each 30 minutes for a day or so. 
+  Otherwise leave it to once every 2 hours. Also if you choose 7 days, understand that no models will be deleted before 7 days since the script
+  needs to run for 7 days before knowing if a model has worked during that period.
+
+- Choose if you want to Create Backup Files. If so a small file will be created for each model that gets deleted and her gallery will be 
+  populated from that file. It's a great option not to loose all those indexed links. 
+  We strongly suggest that you set 'Compress Backup Files' to YES in order to save disk space.
+
+  *** The other option is to not create backup files and use the 'Display Random Models On 404 Galleries and Backup Files Galleries' feature.
+  Meaning that if a user gets redirected to a gallery that does not exist you can choose to display to him an image or an iframe from an
+  online model and choose its category or not.
+
